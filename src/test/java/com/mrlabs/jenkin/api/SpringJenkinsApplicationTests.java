@@ -15,6 +15,7 @@ class SpringJenkinsApplicationTests {
     @Test
     void contextLoads() {
         logger.info("TestCase executing...");
+        logger.info("TestCase executing second log statement...");
         assertEquals(true,true);
     }
 
